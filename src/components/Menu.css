@@ -1,0 +1,123 @@
+.menu-section {
+  background: var(--color-ivory);
+  padding: 110px 8%;
+  color: var(--color-espresso);
+}
+
+.menu-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.menu-eyebrow {
+  color: var(--color-caramel);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.menu-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.menu-heading h2 em {
+  color: var(--color-caramel);
+  font-weight: 400;
+}
+
+.menu-heading p {
+  color: var(--color-taupe);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 45px;
+  flex-wrap: wrap;
+}
+
+.menu-tab {
+  background: transparent;
+  border: 1px solid var(--color-sand);
+  padding: 11px 27px;
+  color: var(--color-taupe);
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menu-tab:hover,
+.menu-tab.active {
+  background: var(--color-espresso);
+  color: var(--color-ivory);
+  border-color: var(--color-espresso);
+}
+
+.menu-items {
+  max-width: 850px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 55px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--color-sand);
+}
+
+.menu-item-info h3 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.menu-item-info p {
+  font-size: 12px;
+  color: var(--color-taupe);
+  line-height: 1.6;
+}
+
+.menu-price {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-top: 5px;
+}
+
+.menu-note {
+  text-align: center;
+  color: var(--color-taupe);
+  font-size: 11px;
+  margin-top: 35px;
+}
+
+@media (max-width: 700px) {
+  .menu-section {
+    padding: 75px 6%;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-tabs {
+    gap: 8px;
+  }
+
+  .menu-tab {
+    padding: 10px 18px;
+  }
+}

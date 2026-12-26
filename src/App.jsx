@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar1";
 import Hero from "./components/Hero";
+import About from "./components/About";
 
 function App() {
   return (
@@ -8,10 +9,7 @@ function App() {
 
       <main>
         <Hero />
-
-        <section id="about" className="placeholder-section">
-          <h2>Our Story</h2>
-        </section>
+        <About />
 
         <section id="menu" className="placeholder-section">
           <h2>Our Menu</h2>

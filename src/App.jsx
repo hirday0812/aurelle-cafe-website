@@ -4,6 +4,8 @@ import About from "./components/About";
 import Menu from "./components/Menu";
 import Experience from "./components/Experience1";
 import Gallery from "./components/Gallery";
+import Visit from "./components/Visit";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -16,11 +18,9 @@ function App() {
         <Menu />
         <Experience />
         <Gallery />
-
-        <section id="visit" className="placeholder-section">
-          <h2>Visit AURELLE</h2>
-        </section>
+        <Visit />
       </main>
+      <Footer />
     </>
   );
 }

@@ -1,0 +1,138 @@
+.experience-section {
+  background: var(--color-espresso);
+  color: var(--color-ivory);
+  padding: 110px 8%;
+}
+
+.experience-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 75px;
+}
+
+.experience-eyebrow {
+  color: var(--color-caramel);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.experience-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.experience-heading h2 em {
+  color: var(--color-caramel);
+}
+
+.experience-heading p {
+  color: #d0c2b5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.experience-content {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 85px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.experience-image {
+  position: relative;
+  height: 530px;
+  overflow: hidden;
+}
+
+.experience-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.experience-image-label {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  background: var(--color-ivory);
+  color: var(--color-espresso);
+  padding: 12px 16px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.experience-details h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.experience-details > p {
+  color: #d0c2b5;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.experience-features {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.experience-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.experience-feature svg {
+  color: var(--color-caramel);
+  flex-shrink: 0;
+}
+
+.experience-feature h4 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.experience-feature p {
+  color: #d0c2b5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+  .experience-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .experience-image {
+    height: 430px;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding: 75px 6%;
+  }
+
+  .experience-heading {
+    margin-bottom: 45px;
+  }
+
+  .experience-image {
+    height: 330px;
+  }
+}

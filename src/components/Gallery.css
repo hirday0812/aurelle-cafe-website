@@ -150,3 +150,26 @@
     transition: none;
   }
 }
+
+/* =================================
+   GALLERY INTERACTION POLISH
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .gallery-card img {
+    transition:
+      transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1),
+      filter 0.4s ease;
+  }
+
+  .gallery-card:hover img {
+    filter: brightness(0.92);
+  }
+}
+
+/* Keyboard accessibility */
+
+.gallery-card:focus-visible {
+  outline: 3px solid var(--color-caramel);
+  outline-offset: 4px;
+}

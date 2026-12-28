@@ -121,3 +121,32 @@
     padding: 10px 18px;
   }
 }
+
+/* =================================
+   MENU INTERACTION POLISH
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .menu-tab {
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.25s ease;
+  }
+
+  .menu-tab:hover {
+    transform: translateY(-2px);
+  }
+
+  .menu-item {
+    transition:
+      padding-left 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .menu-item:hover {
+    padding-left: 8px;
+    border-color: var(--color-caramel);
+  }
+}

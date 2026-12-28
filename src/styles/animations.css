@@ -1,0 +1,115 @@
+/* =================================
+   HERO ENTRANCE ANIMATIONS
+================================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes imageReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Only animate when the visitor
+   has not requested reduced motion */
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-content {
+    animation: fadeUp 0.9s ease-out both;
+  }
+
+  .hero-image {
+    animation: imageReveal 1.2s ease-out both;
+  }
+
+  .hero-content .hero-eyebrow {
+    animation: fadeUp 0.8s ease-out both;
+  }
+
+  .hero-content h1 {
+    animation: fadeUp 0.9s ease-out 0.1s both;
+  }
+
+  .hero-description {
+    animation: fadeUp 0.9s ease-out 0.2s both;
+  }
+
+  .hero-actions {
+    animation: fadeUp 0.9s ease-out 0.3s both;
+  }
+
+  .hero-note {
+    animation: fadeUp 0.9s ease-out 0.4s both;
+  }
+}
+
+/* =================================
+   SCROLL REVEAL ANIMATION
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+      opacity 0.8s ease,
+      transform 0.8s ease;
+  }
+
+  .scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================
+   HOVER INTERACTIONS
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    transition:
+      transform 0.3s ease,
+      background-color 0.3s ease,
+      color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  .hero-primary-btn:hover,
+  .hero-secondary-btn:hover {
+    transform: translateY(-3px);
+  }
+
+  .hero-image {
+    transition: filter 0.4s ease;
+  }
+
+  .hero-visual:hover .hero-image {
+    filter: brightness(0.94);
+  }
+}
+
+/* Keyboard accessibility */
+
+.hero-primary-btn:focus-visible,
+.hero-secondary-btn:focus-visible {
+  outline: 2px solid var(--color-caramel);
+  outline-offset: 5px;
+}

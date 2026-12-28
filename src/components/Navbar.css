@@ -131,3 +131,39 @@
     color: var(--color-ivory);
   }
 }
+
+/* =================================
+   NAVBAR INTERACTION POLISH
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .nav-links a:not(.nav-book-mobile) {
+    transition:
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .nav-links a:not(.nav-book-mobile):hover {
+    transform: translateY(-2px);
+  }
+
+  .nav-book,
+  .nav-book-mobile {
+    transition:
+      background-color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .nav-book:hover,
+  .nav-book-mobile:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.nav-links a:focus-visible,
+.nav-book:focus-visible,
+.nav-book-mobile:focus-visible,
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--color-caramel);
+  outline-offset: 4px;
+}

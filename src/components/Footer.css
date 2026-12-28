@@ -148,3 +148,39 @@
     align-items: flex-start;
   }
 }
+
+/* =================================
+   FOOTER INTERACTIONS
+================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  .footer-links a,
+  .footer-top-link {
+    transition:
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .footer-links a:hover,
+  .footer-top-link:hover {
+    transform: translateX(4px);
+  }
+
+  .footer-social-icons a {
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .footer-social-icons a:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.footer-links a:focus-visible,
+.footer-social-icons a:focus-visible,
+.footer-top-link:focus-visible {
+  outline: 2px solid var(--color-caramel);
+  outline-offset: 4px;
+}

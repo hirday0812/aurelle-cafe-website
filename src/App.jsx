@@ -6,6 +6,7 @@ import Experience from "./components/Experience1";
 import Gallery from "./components/Gallery";
 import Visit from "./components/Visit";
 import Footer from "./components/Footer";
+import ScrollReveal from "./components/ScrollReveal";
 
 function App() {
   return (
@@ -13,13 +14,30 @@ function App() {
       <Navbar />
 
       <main>
+        {/* Hero already has its own entrance animation */}
         <Hero />
-        <About />
-        <Menu />
-        <Experience />
-        <Gallery />
-        <Visit />
+
+        <ScrollReveal>
+          <About />
+        </ScrollReveal>
+
+        <ScrollReveal>
+          <Menu />
+        </ScrollReveal>
+
+        <ScrollReveal>
+          <Experience />
+        </ScrollReveal>
+
+        <ScrollReveal>
+          <Gallery />
+        </ScrollReveal>
+
+        <ScrollReveal>
+          <Visit />
+        </ScrollReveal>
       </main>
+
       <Footer />
     </>
   );
